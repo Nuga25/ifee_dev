@@ -44,7 +44,7 @@ export default function Home() {
   // function to download CV
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = "/files/001-Ifeoluwa-Osinuga-CV.pdf";
+    link.href = "/files/001-Ifeoluwa_Osinuga-Software-Engineer-CV.pdf";
     link.download = "001-Ifeoluwa-Osinuga-CV.pdf";
     link.click();
   };
