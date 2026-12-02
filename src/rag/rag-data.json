@@ -75,6 +75,11 @@
     "content": "Aiming to become a strong software engineer with fullstack capabilities, with interests in AI/ML, accessible user interfaces, and building scalable applications."
   },
   {
+    "id": "experience_tezza",
+    "title": "Frontend Engineering Intern – Tezza Business Solutions (current role)",
+    "content": "Since September 2026, Ifeoluwa has been working as a Frontend Engineering Intern at Tezza Business Solutions; this is her current job. She works across several of Tezza's software products, most notably Riprova (https://riprova-nine.vercel.app/), an AI-powered QA platform built for enterprise testing teams. She built Riprova's website, turning Figma designs into an animated, accessible marketing site, and is now building the user-facing side of the product, owning features from the first sketch of the UI through to the API, the tests and the release."
+  },
+  {
     "id": "experience_siwes",
     "title": "Engineering Intern – Cecure Intelligence Limited",
     "content": "During my SIWES internship at Cecure Intelligence Limited in the Engineering Department, I rotated through frontend engineering, design engineering, cloud engineering, and machine learning/AI. Mentored by senior engineers, I gained hands-on experience building secure, scalable, and user-friendly digital solutions. Strengthened skills in React, TypeScript, Tailwind CSS, Figma, Terraform, and AWS services. Contributed to documentation and learnt best engineering practices."
