@@ -30,7 +30,7 @@ const contactLinks = [
   {
     label: "Resume / CV",
     value: "Download PDF",
-    href: "/files/001-Ifeoluwa-Osinuga-CV.pdf",
+    href: "/files/001-Ifeoluwa_Osinuga-Software-Engineer-CV.pdf",
     icon: "/assets/download-icon.svg",
     isDownload: true,
   },
