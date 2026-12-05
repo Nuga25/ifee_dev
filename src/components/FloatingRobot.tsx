@@ -1,10 +1,17 @@
 "use client";
 
-import Lottie from "lottie-react";
-import robotSaysHi from "../animations/robot-says-hi.json";
+import dynamic from "next/dynamic";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { DialogTitle } from "@radix-ui/react-dialog";
-import RagChat from "./RagChat";
+// Lottie and the animation JSON are heavy, so load them after the page is up
+const RobotAnimation = dynamic(() => import("./RobotAnimation"), {
+  ssr: false,
+});
+
+// The chat (and react-markdown) is only needed once the dialog opens
+const RagChat = dynamic(() => import("./RagChat"), {
+  loading: () => <div className="h-[330px]" />,
+});
 
 export default function FloatingRobot() {
   return (
@@ -14,13 +21,11 @@ export default function FloatingRobot() {
         <DialogTrigger asChild>
           <div>
             {/* Robot animation */}
-            <div className="w-[120px] h-[120px] md:w-[160px] md:h-[160px] hover:scale-105 transition-transform animate-float">
-              <Lottie
-                animationData={robotSaysHi}
-                loop
-                autoplay
-                style={{ width: "100%", height: "100%" }}
-              />
+            {/* Float and hover-scale both use transform, so they sit on separate elements */}
+            <div className="motion-safe:animate-float">
+              <div className="w-[120px] h-[120px] md:w-[160px] md:h-[160px] hover:scale-105 transition-transform">
+                <RobotAnimation />
+              </div>
             </div>
             <button
               className="md:px-6 md:py-2 px-2 py-1 text-[12px] md:text-sm font-bold text-black
