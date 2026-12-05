@@ -2,11 +2,11 @@
 
 import { useState } from "react";
 import FloatingRobot from "@/components/FloatingRobot";
-import AboutPage from "@/app/about/page";
+import AboutSection from "@/components/sections/AboutSection";
 import Image from "next/image";
-import ProjectsPage from "./projects/page";
-import ContactPage from "./contact/page";
-import ExperiencePage from "./experience/page";
+import ProjectsSection from "@/components/sections/ProjectsSection";
+import ContactSection from "@/components/sections/ContactSection";
+import ExperienceSection from "@/components/sections/ExperienceSection";
 import CustomCursor from "@/components/CustomCursor";
 
 
@@ -264,13 +264,13 @@ export default function Home() {
             </div>
           </section>
 
-          <AboutPage />
+          <AboutSection />
 
-          <ProjectsPage />
+          <ProjectsSection />
 
-          <ExperiencePage />
+          <ExperienceSection />
 
-          <ContactPage />
+          <ContactSection />
         </main>
 
         <footer className="text-center py-3 mb-0">

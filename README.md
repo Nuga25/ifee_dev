@@ -57,8 +57,8 @@ This feature demonstrates:
 
 Clone the repository:
 ```bash
-git clone https://github.com/Nuga25/ifee_xoxo.git
-cd ifee_xoxo
+git clone https://github.com/Nuga25/ifee_dev.git
+cd ifee_dev
 ```
 
 Install dependencies:

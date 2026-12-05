@@ -18,7 +18,7 @@ const skills = [
   "AWS",
 ];
 
-const aboutPage = () => {
+const AboutSection = () => {
   return (
     <section
       id="about"
@@ -135,4 +135,4 @@ const aboutPage = () => {
   );
 };
 
-export default aboutPage;
+export default AboutSection;

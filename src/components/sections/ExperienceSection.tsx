@@ -65,7 +65,7 @@ const experiences: Experience[] = [
   },
 ];
 
-const experiencePage = () => {
+const ExperienceSection = () => {
   return (
     <section
       id="experience"
@@ -119,4 +119,4 @@ const experiencePage = () => {
   );
 };
 
-export default experiencePage;
+export default ExperienceSection;

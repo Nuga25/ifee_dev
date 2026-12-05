@@ -100,7 +100,7 @@ function ProjectRow({ project, index }: { project: Project; index: number }) {
   );
 }
 
-const ProjectsPage = () => {
+const ProjectsSection = () => {
   const [activeTab, setActiveTab] = useState<"projects" | "achievements">(
     "projects"
   );
@@ -238,4 +238,4 @@ const ProjectsPage = () => {
   );
 };
 
-export default ProjectsPage;
+export default ProjectsSection;

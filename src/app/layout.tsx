@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Ifeoluwa Osinuga | Software Engineer",
   description:
     "Portfolio of Ifeoluwa Osinuga, a Frontend Focused Software Engineer skilled in React, Next.js, TypeScript, Node.js, Tailwind CSS, UI/UX and cloud-based integrations.",
-  metadataBase: new URL("https://ifee-xoxo.vercel.app"),
+  metadataBase: new URL("https://ifee-dev.vercel.app"),
   keywords: [
     "Ifeoluwa Osinuga",
     "Osinuga Ifeoluwa",
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
     title: "Ifeoluwa Osinuga | Frontend Engineer",
     description:
       "Showcasing projects in React, Next.js, TypeScript, and full-stack development.",
-    url: "https://ifee-xoxo.vercel.app",
+    url: "https://ifee-dev.vercel.app",
     siteName: "Ifeoluwa Osinuga Portfolio",
-    images: ["/images/portfolio-project.png"],
+    images: ["/images/og-image.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ifeoluwa Osinuga Portfolio",
     description:
       "Frontend Engineer | React | Next.js | TypeScript | Tailwind CSS",
-    images: ["/images/portfolio-project.png"],
+    images: ["/images/og-image.png"],
   },
 };
 
@@ -70,7 +70,7 @@ export default function RootLayout({
               jobTitle: "Frontend Engineer",
               description:
                 "Frontend Engineer skilled in React, Next.js, TypeScript, UI/UX Design, and building modern web experiences.",
-              url: "https://ifee-xoxo.vercel.app",
+              url: "https://ifee-dev.vercel.app",
               sameAs: [
                 "https://github.com/Nuga25",
                 "https://www.linkedin.com/in/osinugaifeoluwa",
@@ -80,7 +80,6 @@ export default function RootLayout({
             }),
           }}
         />
-        ;
       </head>
       <body className={manrope.className}>
         <LoadingScreen />

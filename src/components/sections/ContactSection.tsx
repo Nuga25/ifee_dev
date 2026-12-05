@@ -36,7 +36,7 @@ const contactLinks = [
   },
 ];
 
-const ContactPage = () => {
+const ContactSection = () => {
   return (
     <section
       id="contact"
@@ -144,4 +144,4 @@ const ContactPage = () => {
   );
 };
 
-export default ContactPage;
+export default ContactSection;

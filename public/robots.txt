@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ifee-xoxo.vercel.app/sitemap.xml
+Sitemap: https://ifee-dev.vercel.app/sitemap.xml
