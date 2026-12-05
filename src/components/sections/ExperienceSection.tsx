@@ -76,7 +76,7 @@ const ExperienceSection = () => {
         <span className="ml-6">
           <Image
             src="/assets/line.png"
-            alt="line"
+            alt=""
             width={22}
             height={1}
             className="w-40 h-[0.5px]"

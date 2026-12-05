@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 
 const contactLinks = [
@@ -45,21 +43,21 @@ const ContactSection = () => {
       <div className="absolute inset-0 -z-10">
         <Image
           src="/assets/dots-large.svg"
-          alt="Background pattern"
+          alt=""
           width={80}
           height={80}
           className="absolute bottom-60 sm:-bottom-16 -left-12 w-36 sm:w-60"
         />
         <Image
           src="/assets/pattern-big.svg"
-          alt="Background pattern"
+          alt=""
           width={80}
           height={80}
           className="absolute -top-14 -right-10 w-20 sm:w-32 opacity-40"
         />
         <Image
           src="/assets/ellipse-large.png"
-          alt="Background pattern"
+          alt=""
           width={80}
           height={80}
           className="-z-10 absolute -bottom-32 -right-20 w-[270px]"
@@ -73,7 +71,7 @@ const ContactSection = () => {
           <span className="ml-6">
             <Image
               src="/assets/line.png"
-              alt="line"
+              alt=""
               width={32}
               height={1}
               className="w-32 sm:w-60 h-[0.5px]"
@@ -95,12 +93,8 @@ const ContactSection = () => {
               </p>
             </div>
 
-            
-            <a  href="#projects"
-              onClick={(e) => {
-                e.preventDefault();
-                document.getElementById("projects")?.scrollIntoView({ behavior: "smooth", block: "start" });
-              }}
+            <a
+              href="#projects"
               className="self-start mt-8 px-6 py-2.5 rounded-full bg-my-primary text-black font-semibold text-[14px] hover:opacity-90 transition-all"
             >
               See my work

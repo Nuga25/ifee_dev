@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 
 type Props = {
@@ -28,6 +26,7 @@ export default function ProjectCard({
           alt={`${title} thumbnail`}
           width={280}
           height={140}
+          sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
           className="absolute inset-0 w-full h-full"
         />
       </div>

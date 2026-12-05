@@ -26,21 +26,21 @@ const AboutSection = () => {
     >
       <Image
         src="/assets/ellipse-large.png"
-        alt="bg"
+        alt=""
         width={540}
         height={540}
         className="absolute top-[-200px] left-0 w-[200px] sm:w-[400px] opacity-20"
       />
       <Image
         src="/assets/ellipse-large.png"
-        alt="bg"
+        alt=""
         width={540}
         height={540}
         className="absolute -bottom-40 -right-44 w-[200px] sm:w-[600px]"
       />
       <Image
         src="/assets/pattern-big.svg"
-        alt="bg"
+        alt=""
         width={540}
         height={540}
         className="absolute -bottom-40 -left-10 w-[50px] sm:w-[110px] opacity-30"
@@ -48,7 +48,7 @@ const AboutSection = () => {
 
       <Image
         src="/assets/line-horizontal.png"
-        alt="line"
+        alt=""
         width={0}
         height={0}
         className="w-96 h-[0.5px] sm:w-96 mx-auto"
@@ -60,7 +60,7 @@ const AboutSection = () => {
             <span className="ml-6">
               <Image
                 src="/assets/line.png"
-                alt="line"
+                alt=""
                 width={22}
                 height={1}
                 className="sm:60 w-32 h-[0.5px]"
