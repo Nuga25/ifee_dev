@@ -4,72 +4,7 @@ import Image from "next/image";
 import ProjectCard from "@/components/ProjectCard";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-
-const allProjects = [
-  {
-    title: "Space Tourism Website",
-    subtitle:
-      "A frontend mentor challenge--responsive space tourism website that provides information about space travel and related services.",
-    thumbnail: "/images/space-tourism.png",
-    stack: "TypeScript · React.js · Next.js · Tailwind CSS ",
-    liveUrl: "https://space-tourism-website-henna.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/space-tourism-website",
-  },
-  {
-    title: "Etch A Sketch",
-    subtitle:
-      "A web-based drawing playground based on the popular etch a sketch drawing toy invented back in days.",
-    thumbnail: "/images/etch.png",
-    stack: "HTML · CSS · JavaScript ",
-    liveUrl: "https://nuga25.github.io/odin-etch-a-sketch-proj/",
-    githubUrl: "https://github.com/Nuga25/odin-etch-a-sketch-proj",
-  },
-  {
-    title: "Positivus Landing page",
-    subtitle:
-      "A landing page for Positivus, showcasing their products and services.",
-    thumbnail: "/images/positivus.png",
-    stack: "HTML · CSS · JavaScript ",
-    liveUrl: "https://positivus-phi-dun.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/Positivus",
-  },
-  {
-    title: "Loan Dashboard",
-    subtitle:
-      "A static loan dashboard application that helps users manage and track their loans effectively.",
-    thumbnail: "/images/loan-dashboard.png",
-    stack: "React.js · Tailwind CSS · JavaScript · Chart.js ",
-    liveUrl: "https://loan-dashboard-rouge.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/loan-dashboard",
-  },
-  {
-    title: "E-commerce Product Page",
-    subtitle:
-      "A responsive e-commerce product page that displays product details. A challenge by Frontend Mentor.",
-    thumbnail: "/images/product-page.png",
-    stack: "React.js · Tailwind CSS · TypeScript ",
-    liveUrl: "https://e-commerce-product-page-gray-gamma.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/E-commerce-product-page",
-  },
-   {
-    title: "Tic Tac Toe",
-    subtitle:
-      "This is a simple implementation of the classic Tic-Tac-Toe game. A project from TOP(The Odin Project).",
-    thumbnail: "/images/tic-tac-toe.png",
-    stack: "HTML · CSS · JavaScript ",
-    liveUrl: "https://nuga25.github.io/Tic-Tac-Toe/",
-    githubUrl: "https://github.com/Nuga25/Tic-Tac-Toe",
-  },
-  {
-    title: "Todo List",
-    subtitle:
-      "A simple and intuitive todo list application to help users manage their tasks effectively.",
-    thumbnail: "/images/todo-list.png",
-    stack: "HTML · CSS · JavaScript · localStorage",
-    liveUrl: "https://nuga25.github.io/Todo-List/",
-    githubUrl: "https://github.com/Nuga25/Todo-List",
-  },
-];
+import { moreProjects } from "@/data/projects";
 
 const AllProjectsPage = () => {
   const router = useRouter();
@@ -126,12 +61,12 @@ const AllProjectsPage = () => {
 
       {/* Grid layout */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16 mt-10 md:mt-20 text-white">
-        {allProjects.map((project, index) => (
+        {moreProjects.map((project) => (
           <ProjectCard
-            key={index}
+            key={project.title}
             title={project.title}
             subtitle={project.subtitle}
-            thumbnail={project.thumbnail}
+            thumbnail={project.thumbnail ?? ""}
             stack={project.stack}
             liveUrl={project.liveUrl}
             githubUrl={project.githubUrl}

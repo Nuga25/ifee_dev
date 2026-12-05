@@ -5,55 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Carousel from "@/components/Carousel";
 import { motion, AnimatePresence } from "framer-motion";
-
-type Project = {
-  title: string;
-  subtitle: string;
-  thumbnail?: string;
-  screenshots?: { src: string; caption?: string }[];
-  stack: string;
-  liveUrl?: string;
-  githubUrl: string;
-  isMobile?: boolean;
-};
-
-const featuredProjects: Project[] = [
-  {
-    title: "Interneefy",
-    subtitle:
-      "An internship management system designed to streamline the internship process for organizations from onboarding to evaluation.",
-    thumbnail: "/images/interneefy-thumbnail.png",
-    stack:
-      "Next.js · React.js · TypeScript · Tailwind CSS · Node.js · PostgreSQL · Prisma",
-    liveUrl: "https://interneefy-frontend.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/interneefy-frontend",
-  },
-  {
-    title: "ExamPulse",
-    subtitle:
-      "A mobile-based exam notification and scheduling system built with React Native and Firebase, featuring AI-powered course parsing via the Gemini API to auto-generate schedules, push notifications for exam reminders, and a Next.js admin dashboard for managing courses.",
-    screenshots: [
-      { src: "/images/exampulse1.PNG", caption: "Home screen" },
-      { src: "/images/exampulse2.PNG", caption: "Login screen" },
-      { src: "/images/exampulse3.PNG", caption: "Exam schedule screen" },
-      { src: "/images/exampulse4.PNG", caption: "Exam details screen" },
-      { src: "/images/exampulse5.PNG", caption: "Notifications screen" },
-      { src: "/images/exampulse6.png", caption: "Profile screen" },
-    ],
-    stack: "Expo · React Native · Firebase · Gemini AI · Next.js",
-    githubUrl: "https://github.com/Nuga25/exampulse",
-    isMobile: true,
-  },
-  {
-    title: "Wavelength Website",
-    subtitle:
-      "A responsive marketing site for a fictional creative/media studio — built with Next.js, TypeScript, and Tailwind CSS.",
-    thumbnail: "/images/wavelength.png",
-    stack: "Next.js · TypeScript · Tailwind",
-    liveUrl: "https://wavelength-media-co.vercel.app/",
-    githubUrl: "https://github.com/Nuga25/Wavelength-Media-Co.",
-  },
-];
+import { featuredProjects, type Project } from "@/data/projects";
 
 const achievements = [
   {

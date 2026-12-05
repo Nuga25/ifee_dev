@@ -25,49 +25,9 @@
     "content": "A fully responsive personal portfolio website designed to showcase my projects, experience, and skills. It features smooth animations, reusable components, a clean UI, and optimized routing. Built with modern frontend tools and deployed on Vercel. Serves as the central hub for my online presence."
   },
   {
-    "id": "project_interneefy",
-    "title": "Interneefy – Internship Management System",
-    "content": "Interneefy is a full-stack internship management system built as my SIWES project. It streamlines the internship lifecycle for organizations, offering dashboards for admins, supervisors, and interns. Users can register, assign and track tasks, submit reports, and monitor performance. Designed with scalability, clarity, and real-world usability in mind. Built with Next.js, React.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL, and Prisma ORM."
-  },
-  {
-    "id": "project_exampulse",
-    "title": "ExamPulse – Exam Notification and Scheduling System",
-    "content": "ExamPulse is a mobile-based exam notification and scheduling system built as my final year project. It uses AI-powered course parsing via the Gemini API to automatically generate exam schedules, sends push notifications and automated reminders to students, and includes a Next.js admin dashboard for managing courses and schedules. Built with React Native, Expo, Firebase, Gemini AI, and Next.js."
-  },
-  {
-    "id": "project_tictactoe",
-    "title": "Tic Tac Toe Game",
-    "content": "A simple and interactive implementation of the classic Tic-Tac-Toe game. Built as part of The Odin Project curriculum, focusing on DOM manipulation, game logic, modular JavaScript patterns, and responsive layout. Built with HTML, CSS, and JavaScript."
-  },
-  {
     "id": "project_todo",
-    "title": "Advanced Todo Application",
+    "title": "Advanced Todo Application (Next.js and Supabase)",
     "content": "A feature-rich todo application with CRUD operations, pagination, dynamic routing, and database persistence. Built with React.js, Next.js, TypeScript, Tailwind CSS, Daisy UI, and Supabase."
-  },
-  {
-    "id": "project_etchasketch",
-    "title": "Etch A Sketch",
-    "content": "A web-based drawing playground inspired by the classic Etch A Sketch toy. Built as part of The Odin Project curriculum. Users can draw on a grid, choose different sizes, and reset the canvas. Built with HTML, CSS, and JavaScript."
-  },
-  {
-    "id": "project_space_tourism",
-    "title": "Space Tourism Website",
-    "content": "A responsive multipage space-themed website built from a Frontend Mentor challenge. Includes navigation between destinations, crew members, and technology pages. Built with TypeScript, React.js, Next.js, and Tailwind CSS."
-  },
-  {
-    "id": "project_loan_dashboard",
-    "title": "Loan Dashboard",
-    "content": "A static loan dashboard application that allows users to visualize loan metrics and repayment data. Includes charts, responsive layout, and clean design. Built with React.js, Tailwind CSS, JavaScript, and Chart.js."
-  },
-  {
-    "id": "project_positivus",
-    "title": "Positivus Landing Page",
-    "content": "A modern landing page for Positivus, showcasing their services and offerings. Designed with a clean layout, smooth flow, and responsive design. Built with HTML, CSS, and JavaScript."
-  },
-  {
-    "id": "project_ecommerce",
-    "title": "E-commerce Product Page",
-    "content": "A responsive e-commerce product detail page created from a Frontend Mentor challenge. Includes product gallery, add-to-cart functionality, and clean responsive UI. Built with React.js, Tailwind CSS, and TypeScript."
   },
   {
     "id": "career",

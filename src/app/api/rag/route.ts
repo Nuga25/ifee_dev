@@ -1,11 +1,5 @@
 import { NextResponse } from "next/server";
-import ragData from "@/rag/rag-data.json";
-
-interface RagDataItem {
-  id: string;
-  title: string;
-  content: string;
-}
+import { knowledgeEntries } from "@/rag/knowledge";
 
 interface GeminiStreamChunk {
   candidates?: Array<{
@@ -150,9 +144,7 @@ function findRelevantContext(query: string): string[] {
     .split(" ")
     .filter((word) => word.length > 2 && !STOPWORDS.has(word));
 
-  const typedRagData = ragData as RagDataItem[];
-
-  const scored = typedRagData.map((item) => {
+  const scored = knowledgeEntries.map((item) => {
     const contentLower = item.content.toLowerCase();
     const titleLower = item.title.toLowerCase();
 
