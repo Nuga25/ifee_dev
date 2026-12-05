@@ -51,6 +51,7 @@ function ProjectRow({ project, index }: { project: Project; index: number }) {
               alt={`${project.title} thumbnail`}
               width={640}
               height={400}
+              sizes="(min-width: 1024px) 45vw, 90vw"
               className="w-full h-auto object-cover"
             />
           </div>
@@ -78,16 +79,18 @@ function ProjectRow({ project, index }: { project: Project; index: number }) {
             reversed ? "lg:justify-end" : "lg:justify-start"
           }`}
         >
-          
-          <a  href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-4 py-2 rounded-full border border-gray-700/60 text-white text-[13px] font-semibold hover:border-my-primary transition-all"
-          >
-            Live ↔
-          </a>
-          
-          <a  href={project.githubUrl}
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-full border border-gray-700/60 text-white text-[13px] font-semibold hover:border-my-primary transition-all"
+            >
+              Live ↔
+            </a>
+          )}
+          <a
+            href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 rounded-full border border-gray-700/60 text-white text-[13px] font-semibold hover:border-my-primary transition-all"
@@ -112,7 +115,7 @@ const ProjectsSection = () => {
     >
       <Image
         src="/assets/dots-small.svg"
-        alt="Background pattern"
+        alt=""
         width={80}
         height={80}
         className="absolute top-16 md:right-60 right-10 w-10 sm:w-16"
@@ -120,7 +123,7 @@ const ProjectsSection = () => {
 
       <Image
         src="/assets/ellipse-large.png"
-        alt="Background pattern"
+        alt=""
         width={80}
         height={80}
         className="absolute top-48 -left-40 w-[250px] sm:w-[500px] -z-10"
@@ -132,7 +135,7 @@ const ProjectsSection = () => {
           <span className="ml-6">
             <Image
               src="/assets/line.png"
-              alt="line"
+              alt=""
               width={32}
               height={1}
               className="sm:w-60 w-32 h-[0.5px]"

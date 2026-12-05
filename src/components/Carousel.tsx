@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -32,25 +32,25 @@ export default function Carousel({
   const isPaused = useRef(false);
 
   // autoplay logic
-  const startAutoPlay = () => {
+  const stopAutoPlay = useCallback(() => {
+    if (timerRef.current) {
+      clearInterval(timerRef.current);
+      timerRef.current = null;
+    }
+  }, []);
+
+  const startAutoPlay = useCallback(() => {
     if (autoPlay && !timerRef.current && !isPaused.current) {
       timerRef.current = window.setInterval(() => {
         setPage(([p]) => [p + 1, 1]);
       }, autoPlayInterval);
     }
-  };
-
-  const stopAutoPlay = () => {
-    if (timerRef.current) {
-      clearInterval(timerRef.current);
-      timerRef.current = null;
-    }
-  };
+  }, [autoPlay, autoPlayInterval]);
 
   useEffect(() => {
     startAutoPlay();
     return stopAutoPlay;
-  }, [autoPlay, autoPlayInterval]);
+  }, [startAutoPlay, stopAutoPlay]);
 
   // swipe threshold
   const swipeConfidenceThreshold = 10000;
@@ -127,12 +127,18 @@ export default function Carousel({
           >
             <Image
               src={slides[imageIndex].src}
-              alt={`slide-${imageIndex}`}
+              alt={slides[imageIndex].caption ?? `Slide ${imageIndex + 1}`}
               fill
+              // Slides mount as they rotate in, so load right away instead of lazily
+              loading="eager"
+              sizes={
+                variant === "portrait"
+                  ? "240px"
+                  : "(min-width: 1024px) 900px, 90vw"
+              }
               className={`w-full h-full ${
                 variant === "portrait" ? "object-contain" : "object-cover"
               }`}
-              priority
             />
 
             {/* Caption only overlays for landscape */}
@@ -199,6 +205,7 @@ export default function Carousel({
           {slides.map((_, i) => (
             <button
               key={i}
+              aria-label={`Go to slide ${i + 1}`}
               onClick={() => {
                 setPage([i, i > imageIndex ? 1 : -1]);
                 startAutoPlay();
