@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Fira_Code, Manrope } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import LoadingScreen from "@/components/LoadingScreen";
 
 const firaCode = Fira_Code({ 
   subsets: ["latin"], 
@@ -81,8 +80,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={manrope.className}>
-        <LoadingScreen />
+      <body className={`${manrope.className} bg-bg-dark`}>
         {children}
         <Analytics />
       </body>
